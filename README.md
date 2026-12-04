@@ -1,4 +1,4 @@
-# Fresh Corner Delivery
+# Fresh Delivery
 
 Fresh Corner Delivery is a full-stack food and grocery delivery platform that allows customers to browse products, place orders, make online payments, and track deliveries.
 
